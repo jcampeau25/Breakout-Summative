@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Breakout Summative", "Breakout Summative.csproj", "{0E9DEE3E-15B2-4E4C-9218-6EFFDF9D064B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0E9DEE3E-15B2-4E4C-9218-6EFFDF9D064B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E9DEE3E-15B2-4E4C-9218-6EFFDF9D064B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E9DEE3E-15B2-4E4C-9218-6EFFDF9D064B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E9DEE3E-15B2-4E4C-9218-6EFFDF9D064B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {10F43991-6571-4722-8EE4-BA3E5A5CD442}
+	EndGlobalSection
+EndGlobal
