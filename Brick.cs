@@ -31,6 +31,7 @@ namespace Breakout_Summative
         public Rectangle Rect
         {
             get { return _location; }
+            set { _location = value; }
         }
 
 
